@@ -5,3 +5,6 @@
 pub mod layout;
 pub mod media;
 pub mod playback;
+
+#[cfg(test)]
+mod tests;
