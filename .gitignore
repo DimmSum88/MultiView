@@ -424,3 +424,36 @@ FodyWeavers.xsd
 
 # Official VS Code C# Dev Kit Extension exclusion
 #*.lscache
+
+
+# Rust
+/target/
+**/target/
+Cargo.lock
+
+# Swift / Xcode
+.build/
+DerivedData/
+.swiftpm/
+*.xcuserstate
+xcuserdata/
+*.xccheckout
+*.ipa
+*.dSYM/
+*.xcarchive
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Local secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Local outputs
+/dist/
+/coverage/
