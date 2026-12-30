@@ -429,7 +429,6 @@ FodyWeavers.xsd
 # Rust
 /target/
 **/target/
-Cargo.lock
 
 # Swift / Xcode
 .build/
